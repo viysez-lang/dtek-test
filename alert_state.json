@@ -55,5 +55,10 @@
       }
     }
   },
-  "known_emergency_outage": null
+  "known_emergency_outage": {
+    "sub_type": "Екстренні відключення (Аварійне без застосування графіку погодинних відключень)",
+    "start_date": "16:20 30.11.2026",
+    "end_date": "17:30 30.11.2026",
+    "outage_type": "2"
+  }
 }
