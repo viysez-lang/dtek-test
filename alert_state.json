@@ -27,7 +27,7 @@
   ],
   "known_schedules": {
     "2026-12-02": {
-      "fingerprint": "f37fdf32676123732bd2dc31a72e7f908f5ad535d44fd83b7b558e6fc9d85498",
+      "fingerprint": "d5f3cd709528017cf845086b5131d001e3d4e15da22f91993ec01c54ebd2389e",
       "statuses": {
         "1": "no",
         "2": "first",
@@ -44,15 +44,15 @@
         "13": "yes",
         "14": "yes",
         "15": "yes",
-        "16": "yes",
-        "17": "yes",
-        "18": "yes",
-        "19": "yes",
-        "20": "yes",
+        "16": "second",
+        "17": "no",
+        "18": "no",
+        "19": "no",
+        "20": "first",
         "21": "yes",
         "22": "yes",
-        "23": "no",
-        "24": "no"
+        "23": "yes",
+        "24": "yes"
       }
     }
   },
