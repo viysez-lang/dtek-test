@@ -89,7 +89,7 @@
   "known_emergency_outage": {
     "sub_type": "Аварійні ремонтні роботи",
     "start_date": "19:10 23.12.2026",
-    "end_date": "23:03 23.12.2026",
+    "end_date": "03:03 24.12.2026",
     "outage_type": "2"
   }
 }
