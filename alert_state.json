@@ -27,7 +27,7 @@
   ],
   "known_schedules": {
     "2026-12-23": {
-      "fingerprint": "3b17c11b9db014ac7e9cc32f3b1e83c96ee1518bf6ec9972a78e386479b2c26b",
+      "fingerprint": "f8f7f39cc373b246d962fc4e0f42673f1856dd54adc9676253ff17d6eca8df93",
       "statuses": {
         "1": "no",
         "2": "no",
@@ -48,7 +48,7 @@
         "17": "yes",
         "18": "yes",
         "19": "yes",
-        "20": "no",
+        "20": "second",
         "21": "no",
         "22": "no",
         "23": "no",
