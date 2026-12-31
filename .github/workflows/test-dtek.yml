@@ -47,7 +47,7 @@ jobs:
           from pathlib import Path
           from zoneinfo import ZoneInfo
 
-          from curl_cffi.requests import AsyncSession
+          import aiohttp
           from dtek_client import DtekClient
           from dtek_client.browser_auth import get_cleared_cookies
 
