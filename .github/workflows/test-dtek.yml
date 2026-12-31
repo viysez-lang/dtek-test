@@ -216,16 +216,16 @@ jobs:
               if csrf_token:
                   headers["X-CSRF-Token"] = csrf_token
 
-              async with DtekClient(
-                  "dnem",
-                  ajax_url=base + "/ua/ajax",
-                  session=AsyncSession(
-                      timeout=30,
-                      headers=headers,
-                      cookies=cookies,
-                      impersonate="chrome120",
-                  ),
-              ) as client:
+              async with aiohttp.ClientSession(
+                  timeout=aiohttp.ClientTimeout(total=30),
+                  headers=headers,
+                  cookies=cookies,
+              ) as session:
+                  async with DtekClient(
+                      "dnem",
+                      ajax_url=base + "/ua/ajax",
+                      session=session,
+                  ) as client:
                   response = await client.get_home_num(CITY, STREET)
 
                   if HOUSE not in response.houses:
